@@ -32,8 +32,8 @@ window.SITE_DATA = {
       year: "2026",
       cover: "DSCF3045-edited.jpg",
       assetBase: "assets/the-fold",
-      excerptZh: "在北京，两种时间共享着同一套地理坐标。穿过一道普通的公园门，另一层折叠的空间便悄然展开。",
-      excerptEn: "In Beijing, two kinds of time share the same geographic coordinates. Step through an ordinary park gate, and another folded layer of space quietly opens.",
+      excerptZh: "在北京，两种时间共享了同一套地理坐标。",
+      excerptEn: "In Beijing, two kinds of time share the same geographic coordinates.",
       introZh: [
         "在北京，两种时间共享着同一套地理坐标。",
         "墙外是属于年轻人的城市：由屏幕、日程表、通勤路线和不断加速的生存惯性构成。时间在这里被精细切分，人被压缩进效率与产出的逻辑里，在密集的连接中保持着高度的孤立。",
@@ -93,8 +93,8 @@ window.SITE_DATA = {
       year: "2026",
       cover: "L1031102_Edited.jpg",
       assetBase: "assets/pragues-breath",
-      excerptZh: "我无意将布拉格呈现为一幅静止的历史图景，而是将它视作一个呼吸着的有机体——在自然、建筑与人的日常交汇处，观察城市轻缓的起伏与重复。",
-      excerptEn: "Rather than presenting Prague as a static historical image, I photograph it as a living organism—tracing the quiet intersections of nature, architecture, and everyday human presence.",
+      excerptZh: "“幸福是对重复的渴望。”",
+      excerptEn: "“Happiness is the longing for repetition.”",
       introZh: [
         "米兰·昆德拉曾写道：“慢与记忆之间，快与遗忘之间，存在着某种隐秘的联系。”在这组作品中，我正是循着慢、记忆与重复之间的关系去接近布拉格。作为一座历经逾千年沉淀的城市，布拉格的过往并不仅仅留存于纪念碑与建筑地标之中，也栖息在更安静的片刻里，在它轻缓的起伏之间。",
         "我无意将布拉格呈现为一幅静止的历史图景，或是一处明信片式的旅行目的地，而是将它视作一个呼吸着的有机体来拍摄。我的目光停留在自然、建筑与人的在场之间那些微妙的交汇处——在那里，城市漫长的历史与自然的节律、平凡的当代日常相遇。我试图去感受并捕捉布拉格的呼吸：河流、树木、桥梁、公园与散落的光影碎片，共同构成了同一种视觉语言。透过这些元素，我观察着这座城市如何在持续流动之中，又一次次回到熟悉的节律里。",
