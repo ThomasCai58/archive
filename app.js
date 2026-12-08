@@ -142,11 +142,11 @@
       let plateCursor = 0;
       const blocks = book.sequence
         .map((item) => {
-          if (item.layout === "diptych") {
+          if (item.layout === "diptych" || item.layout === "square-diptych") {
             const p1 = activePlates[plateCursor++];
             const p2 = activePlates[plateCursor++];
             return `
-              <div class="plate-block layout-diptych">
+              <div class="plate-block layout-${item.layout}">
                 <div class="diptych-row">
                   <figure class="plate-frame" data-open-lb="${p1.num - 1}">
                     <img src="${p1.full}" alt="Plate ${pad(p1.num)}" loading="lazy">
