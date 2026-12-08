@@ -13,8 +13,7 @@ window.SITE_DATA = {
       "His work looks toward the slower, offline corners of the contemporary city—marginal ecologies and folds of time overlooked by the mainstream gaze."
     ],
     links: [
-      { label: "Email", value: "your-email@example.com", href: "mailto:your-email@example.com" },
-      { label: "GitHub", value: "github.com/your-username", href: "https://github.com" }
+      { label: "GitHub", value: "github.com/XingsuLi", href: "https://github.com/XingsuLi" }
     ]
   },
 
