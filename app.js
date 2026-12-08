@@ -114,14 +114,9 @@
       <section class="archive-section">
         <div class="archive-header">
           <span class="archive-kicker">${copy.archiveKicker}</span>
-          <span class="archive-count">${copy.seriesCount(data.books.length)}</span>
         </div>
         <div class="books-list">
           ${cardsHtml}
-        </div>
-        <div class="archive-upcoming">
-          <span>${copy.upcomingLeft}</span>
-          <span>${copy.upcomingRight}</span>
         </div>
       </section>
     `;
