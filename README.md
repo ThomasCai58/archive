@@ -1,28 +1,42 @@
-# 李行素 / Xingsu Li — Photography Archive
+# 蔡淞霖 / Thomas C
 
-极简纯白画廊风格的个人摄影集网站，零构建依赖（纯 HTML / CSS / Vanilla JS），可直接免费托管在 **GitHub Pages**。
+## 背 / In Passing
 
-## 目录结构
+有些照片，我拍的是人，想留下的却是时间。
 
-- `index.html` / `styles.css` / `app.js` — 网站主体（支持中英切换、画册编排流、图版索引网格、全屏灯箱与深浅底切换）
-- `data/books.js` — 所有摄影集的文字、顺序与排版节奏配置
-- `assets/<series-id>/full/` & `thumb/` — 经网页优化的 2000px 高清图与 640px 缩略图
-- `scripts/prepare_series.py` — 一键批量压缩新摄影集并生成 `books.js` 配置模板的脚本
+Sometimes I photograph people. What I’m trying to hold on to is time.
 
-## 如何添加新的摄影集
+[进入摄影网站](https://thomascai58.github.io/archive/)  
+[浏览《背》画册](https://thomascai58.github.io/archive/edition.html)
 
-1. 准备好新摄影集的照片文件夹，运行：
-   ```bash
-   python3 scripts/prepare_series.py my-new-series "/path/to/your/photos"
-   ```
-2. 把终端输出的配置对象粘贴到 `data/books.js` 的 `books` 数组中，修改标题、序言和每张图的版式（`full` / `classic` / `left` / `right` / `intimate` / `diptych`）。
+---
 
-## 如何免费发布到 GitHub Pages
+## 关于这个网站
 
-1. 在 GitHub 上新建一个公开仓库（推荐命名为 `<你的GitHub用户名>.github.io`，这样访问地址最简洁：`https://<你的GitHub用户名>.github.io/`）。
-2. 将本目录推送到该仓库的 `main` 分支：
-   ```bash
-   git remote add origin https://github.com/<你的GitHub用户名>/<仓库名>.git
-   git push -u origin main
-   ```
-3. 打开仓库的 **Settings → Pages**，将 **Source** 设为 `Deploy from a branch`，分支选择 `main` / `/ (root)`，保存后约 1–2 分钟即可访问。
+这是我的个人摄影档案，用来整理照片和摄影系列。
+
+第一组作品《背 / In Passing》收录了 22 张在香港拍摄的照片。它们记录了街道、渡轮和日常生活中的人与场景。
+
+## 仓库结构
+
+- `index.html` — 摄影网站主页
+- `styles.css` — 网站样式
+- `app.js` — 画册展示、中英切换和灯箱功能
+- `data/books.js` — 摄影集信息和图版顺序
+- `edition.html` — 《背》的独立画册页面
+- `assets/` — 照片及缩略图
+- `scripts/prepare_series.py` — 处理新摄影集照片的脚本
+
+## 添加新的摄影集
+
+准备好照片文件夹后，可以在仓库目录运行：
+
+```bash
+python scripts/prepare_series.py my-new-series "照片文件夹路径"
+```
+
+按照脚本输出的提示，将摄影集配置加入 `data/books.js`，然后修改标题、文字和照片排版。
+
+## 联系方式
+
+[GitHub · ThomasCai58](https://github.com/ThomasCai58)
